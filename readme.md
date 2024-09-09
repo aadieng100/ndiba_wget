@@ -17,4 +17,4 @@ L'objectif de ce projet consiste à recréer certaines fonctionnalités d' wgetu
 
 . La fonctionnalité principale sera de télécharger un site Web entier, reflétant un site Web
 
-NB: IL NE RESTE QUE LE MIRRORING
+NB: IL NE RESTE QUE LE MIRRORING ET METTRE CHAQUE FONCTION DANS UN FICHIER PUIS DANS UN DOSSIER QU'ON NOMMERA UTILS
