@@ -16,3 +16,5 @@ L'objectif de ce projet consiste à recréer certaines fonctionnalités d' wgetu
 . Télécharger plusieurs fichiers en même temps, en lisant de manière asynchrone un fichier contenant plusieurs liens de téléchargement
 
 . La fonctionnalité principale sera de télécharger un site Web entier, reflétant un site Web
+
+NB: IL NE RESTE QUE LE MIRRORING
