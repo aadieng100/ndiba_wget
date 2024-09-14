@@ -168,7 +168,7 @@ Copy code
 ./target/release/wget-rust --help
 
 ## Contributers
-- [diaba](https://learn.zone01dakar.sn/git/daiba) (Daibou BA)
+- [daiba](https://learn.zone01dakar.sn/git/daiba) (Daibou BA)
 - [ndiba](https://learn.zone01dakar.sn/git/ndiba) (Ndiaga BA)
 - [ssock](https://learn.zone01dakar.sn/git/ssock) (Serigne Saliou SOCK)
 - [ialimoud](https://learn.zone01dakar.sn/git/ialimoud) 
